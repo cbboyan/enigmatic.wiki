@@ -1,1 +1,3 @@
-Welcome to the enigmatic wiki!
+Welcome to the ENIGMATIC wiki!
+
+* [Enigmatic Parameters](EnigmaticParameters)
