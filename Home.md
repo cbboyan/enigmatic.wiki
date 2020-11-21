@@ -1,3 +1,3 @@
 Welcome to the ENIGMATIC wiki!
 
-* [Enigmatic Parameters](EnigmaticParameters)
+* [Enigmatic Parameters](Enigmatic-Parameters)
