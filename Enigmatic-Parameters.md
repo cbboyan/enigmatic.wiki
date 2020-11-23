@@ -11,9 +11,9 @@
 
 | param     | description | examples | type
 | --------- | ----------- | -------- | ----
-| `features` |  | `"C(l):G:T:P"`, `"C(l,x,s,a,h)"` | `str`
-| `refs` |  | `["mzr02","mzr03"]` | `list` of `str`
-| `dataname` |  | `"second-loop"` | `str`
+| `features` | feature specifier string | `"C(l):G:T:P"`, `"C(l,x,s,a,h)"` | `str`
+| `refs` | strategies to combine the model with | `["mzr02","mzr03"]` | `list` of `str`
+| `dataname` | experiment name | `"ijcar20"`, `"second-loop"` | `str`
 | `split` | train/test split ratio (_0<x<1_)| `0.1` | `float` or `False`
 | `chunksize` | chunk size in bytes for training file split | `52428800` | `int` or `None`
 
