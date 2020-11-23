@@ -6,7 +6,7 @@ The directory should be relative to the current working directory (or to the dir
 
 + every **regular** file (not directory, not hidden) in the directory must be a TPTP problem
 + directories are **not** saerched recursively 
-+ `bids` can contain `/` which is substituted by `+` when translating to a file name within Enigmatic data hierarchy.
++ `bid` can contain `/` which is substituted by `+` when translating to a file name within Enigmatic data hierarchy.
 
 #### Examples
 
