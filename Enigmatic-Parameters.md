@@ -2,7 +2,7 @@
 
 | param     | description | examples | type
 | --------- | ----------- | -------- | ----
-| `bid`     | benchmark id | `"mizar40/all"` | `str`
+| `bid`     | [benchmark id](Benchmark-ID) | `"mizar40/all"` | `str`
 | `pids`    | list of eprover strategies (protocols) to evaluate | `["mzr02"]` | `list` of `str`
 | `ref`     | reference strategy for +/- summary | `mzr02` | `str`
 | `ebinary`  | alternative eprover binary | `"eprover"` (default), `"/bin/enigmatic-eprover"` | `str`
