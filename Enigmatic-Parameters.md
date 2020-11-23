@@ -4,7 +4,7 @@
 | --------- | ----------- | -------- | ----
 | `bid`     | benchmark id | `"mizar40/all"` | `str`
 | `pids`    | list of eprover strategies (protocols) to evaluate | `["mzr02"]` | `list` of `str`
-| `ref`     | reference strategy for +/- metrics | `mzr02` | `str`
+| `ref`     | reference strategy for +/- summary | `mzr02` | `str`
 | `ebinary`  | alternative eprover binary | `"eprover"` (default), `"/bin/enigmatic-eprover"` | `str`
 | `eargs`    | additional eprover arguments | `"-s --training-examples=3 --free-numbers"` | `str`
 
