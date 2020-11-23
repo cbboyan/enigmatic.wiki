@@ -1,4 +1,10 @@
 ###### TODO Queue ######
 
-* implement batch training of split trains 
-* create trains in memory (per batch) and save them compressed directly without writing uncompressed `train.in` to the disc.
+* batch training of split trains 
+* create trains in memory
+
+***
+
+###### Change log ######
+
+`[2020-11-22]` split `train.in` into chunks 
