@@ -5,6 +5,6 @@
 
 ***
 
-###### Change log ######
+###### Change Log ######
 
 * split `train.in` into chunks 
