@@ -1,14 +1,16 @@
-(also `bid`) is the directory with benchmark problems relative to the current working directory (or the directory in environment variable `ATPY_BENCHMARKS`).
+(also `bid`) is the directory with benchmark TPTP problems.
+
+The directory should be relative to the current working directory (or to the directory in environment variable `ATPY_BENCHMARKS`).
 
 #### Notes
 
 + every **regular** file (not directory, not hidden) in the directory must be a TPTP problem
 + directories are **not** checked recursively 
-+ `bids` can contain `/`
++ `bids` can contain `/` which is substituted by `+` when translating to a file name within Enigmatic data hierarchy.
 
 #### Examples
 
-+ `problems`
++ `benchmark`
 + `tptp/SYN`
 + `mizar40/all`
 + `mizar40/all/tenth`
