@@ -16,7 +16,7 @@
 | `refs` | strategies to combine the model with | `["mzr02","mzr03"]` | `list` of `str`
 | `dataname` | experiment name | `"ijcar20"`, `"second-loop"` | `str`
 | `split` | train/test split ratio (_0<x<1_)| `0.1` | `float` or `False`
-| `chunksize` | chunk size in bytes for training file split | `52428800` | `int` or `None`
+| `chunksize` | chunk size in bytes for training file split | `80*2**30` (80 GB ;-) | `int` or `None`
 
 ### Miscellaneous params
 
